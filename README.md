@@ -1,9 +1,9 @@
 # 嗨视货架 ShelfTV 1.7.0
 
-仿 [Open Shelf](https://github.com/wingedpanther/openshelf) 思路做的国内可用Android TV 应用商店：
+仿 [Open Shelf](https://github.com/wingedpanther/openshelf) 思路做的国内可用Android TV 开源应用货架：
 包名 `io.hishelf.tv`，遥控器全程可操作，装到电视/盒子上就能搜索、下载、安装应用。
 
-Open Shelf 本质上做三件事：把 GitHub 上的开源 TV 应用列成目录、按盒子架构挑对的 APK、装完还能检查更新。
+Open Shelf 本质上做三件事：把官方应用和GitHub 上的开源 TV 应用列成目录、按盒子架构挑对的 APK、装完还能检查更新。
 
 | | Open Shelf | 嗨视货架 |
 |---|---|---|
