@@ -33,25 +33,6 @@
       "tags": ["应用市场", "商店"]
     },
     {
-      "id": "kodi",
-      "name": "Kodi",
-      "pkg": "org.xbmc.kodi",
-      "category": "播放器",
-      "summary": "开源媒体中心，能读本地硬盘、NAS、SMB、WebDAV，插件体系庞大。这里给的是清华镜像站的官方 APK，国内下载不用翻墙，按你的盒子 CPU 自动选 arm64 或 arm 版本。",
-      "apk": "",
-      "abi": {
-        "arm64-v8a": "https://mirrors.tuna.tsinghua.edu.cn/kodi/releases/android/arm64-v8a/kodi-21.2-Omega-arm64-v8a.apk",
-        "armeabi-v7a": "https://mirrors.tuna.tsinghua.edu.cn/kodi/releases/android/arm/kodi-21.2-Omega-armeabi-v7a.apk"
-      },
-      "page": "https://kodi.tv/download/android",
-      "versionName": "21.2",
-      "versionCode": 0,
-      "size": 0,
-      "source": "清华 TUNA 镜像",
-      "pinyin": "kodi",
-      "tags": ["播放器", "媒体中心", "开源"]
-    },
-    {
       "id": "jellyfin-tv",
       "name": "Jellyfin 电视版",
       "pkg": "org.jellyfin.androidtv",
@@ -167,14 +148,14 @@
     },
     {
       "id": "airbridge",
-      "name": "互传",
+      "name": "嗨视互传",
       "pkg": "com.airbridge.transfer",
       "category": "工具",
       "summary": "作者自研的互传（AirBridge）：手机和电视之间直接传文件，不经过任何云服务。带 leanback 启动入口，遥控器能操作。仓库型条目，安装时实时取 GitHub 最新 release，下载走 ghproxy 加速。",
-      "apk": "",
+      "apk": "https://github.com/lzhmh/AirBridge/releases/download/%E5%97%A8%E8%A7%86%E4%BA%92%E4%BC%A0/v2.52.apk",
       "repo": "lzhmh/AirBridge",
       "page": "",
-      "versionName": "2.29",
+      "versionName": "2.52",
       "versionCode": 40,
       "size": 340844,
       "source": "GitHub Releases",
@@ -188,8 +169,12 @@
       "category": "播放器",
       "summary": "开源音乐播放器：本地音乐 + 自己装插件扩展音源，界面干净无广告。注意它是按手机触屏设计的，装在电视上能用但遥控器操作别扭，电视端建议配鼠标或手机遥控。仓库型条目，安装时按设备架构自动挑 arm64-v8a / armeabi-v7a 包。",
       "apk": "",
+      "abi": {
+        "x86_64": "https://github.com/maotoumao/MusicFree/releases/download/v1.0.2/MusicFree-v1.0.2-x86_64.apk",
+        "x86": "https://github.com/maotoumao/MusicFree/releases/download/v1.0.2/MusicFree-v1.0.2-x86.apk"
+      },
       "repo": "maotoumao/MusicFree",
-      "page": "",
+      "page": "https://github.com/maotoumao/MusicFree",
       "versionName": "1.0.2",
       "versionCode": 410002,
       "size": 28933710,
@@ -218,7 +203,7 @@
       "name": "羽乒赛务",
       "pkg": "com.courtside.yuping",
       "category": "体育",
-      "summary": "羽毛球 / 乒乓球赛事工具（badminton 项目），APK 内显示名「羽乒赛务」。手机端应用，没有 leanback 电视入口，装在电视上要配鼠标或手机遥控来点。直链固定取 V1.18；该 release 的 tag 是中文「羽毛球乒乓球赛事」，链接里必须写成百分号编码形式。",
+      "summary": "羽毛球 / 乒乓球赛事工具（badminton 项目），APK 内显示名「羽乒赛务」。手机端应用，没有 leanback 电视入口，装在电视上要配鼠标或手机遥控来点。直链固定取 V1.18。",
       "apk": "https://github.com/lzhmh/badminton/releases/download/%E7%BE%BD%E6%AF%9B%E7%90%83%E4%B9%92%E4%B9%93%E7%90%83%E8%B5%9B%E4%BA%8B/V1.18.apk",
       "repo": "",
       "page": "",
