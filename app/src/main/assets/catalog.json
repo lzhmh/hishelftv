@@ -1,0 +1,242 @@
+{
+  "schema": 1,
+  "updated": "2026-12-29",
+  "apps": [
+    {
+      "id": "dangbei-market",
+      "name": "当贝市场",
+      "pkg": "com.dangbeimarket",
+      "category": "应用市场",
+      "summary": "国内电视应用最全的应用市场之一。装它等于再开一个商店，影视、直播、工具、游戏都能在里面找到，还带远程推送和垃圾清理。直链是官网的 update 通道，永远指向当前最新版（实测 6.0.8.1 / versionCode 60081，10.3MB，1 秒内下完）。",
+      "apk": "https://app.qingyingyong.net/update/dangbeimarket.apk",
+      "page": "https://www.dangbei.com/apps/",
+      "versionName": "6.0.8.1",
+      "versionCode": 60081,
+      "size": 10268867,
+      "source": "当贝官网直链",
+      "pinyin": "dbsc",
+      "tags": [
+        "应用市场",
+        "商店",
+        "必备"
+      ]
+    },
+    {
+      "id": "shafa-market",
+      "name": "沙发管家",
+      "pkg": "com.shafa.market",
+      "category": "应用市场",
+      "summary": "另一家老牌电视应用市场，应用量也很大，带一键安装、应用管理、直播聚合入口。直链用官网的 latest 通道，永远指向当前最新版（实测 4.9.89 / versionCode 375，12.8MB，有 leanback，arm64-v8a / armeabi-v7a / x86 都支持）。",
+      "apk": "https://zero.shafa.com/file/webwww/shafa_market/latest",
+      "page": "https://www.shafa.com/",
+      "versionName": "4.9.89",
+      "versionCode": 375,
+      "size": 12794537,
+      "source": "沙发网直链",
+      "pinyin": "sfgj",
+      "tags": [
+        "应用市场",
+        "商店"
+      ]
+    },
+    {
+      "id": "dangbei-desktop",
+      "name": "当贝桌面",
+      "pkg": "com.dangbei.tvlauncher",
+      "category": "桌面",
+      "summary": "很多人换掉原厂桌面的第一选择：轻、快、能自由排布应用，老人小孩都好用。直链是官网给的 4.1.7 安装包（versionCode 117，17MB），全架构都有。注意它是桌面（HOME），装完会问你要不要设为默认桌面。",
+      "apk": "https://app.qingyingyong.net/down/20230419/dbzm_4.1.7_dangbei.apk",
+      "page": "https://www.dangbei.com/desktop/",
+      "versionName": "4.1.7",
+      "versionCode": 117,
+      "size": 16987184,
+      "source": "当贝官网直链",
+      "pinyin": "dbzm",
+      "tags": [
+        "桌面",
+        "替换原厂"
+      ]
+    },
+    {
+      "id": "airbridge",
+      "name": "互传",
+      "pkg": "com.airbridge.transfer",
+      "category": "工具",
+      "summary": "作者自研的互传（AirBridge）：手机和电视之间直接传文件，不经过任何云服务。带 leanback 启动入口，遥控器能操作。仓库型条目，安装时实时取 GitHub 最新 release，下载走 ghproxy 加速。",
+      "apk": "",
+      "repo": "lzhmh/AirBridge",
+      "page": "",
+      "versionName": "2.29",
+      "versionCode": 40,
+      "size": 340844,
+      "source": "GitHub Releases",
+      "pinyin": "huchuan hc",
+      "tags": [
+        "工具",
+        "传输",
+        "手机投送"
+      ]
+    },
+    {
+      "id": "dangbei-cast",
+      "name": "当贝投屏",
+      "pkg": "com.dangbei.cast",
+      "category": "投屏",
+      "summary": "手机投到电视的投屏工具，支持 AirPlay、DLNA、Miracast，追剧、开会都能用。官网页面下载。",
+      "apk": "",
+      "page": "https://www.dangbei.com/touping/",
+      "versionName": "",
+      "versionCode": 0,
+      "size": 0,
+      "source": "当贝官网",
+      "pinyin": "dbtp",
+      "tags": [
+        "投屏",
+        "工具"
+      ]
+    },
+    {
+      "id": "musicfree",
+      "name": "MusicFree",
+      "pkg": "fun.upup.musicfree",
+      "category": "播放器",
+      "summary": "开源音乐播放器：本地音乐 + 自己装插件扩展音源，界面干净无广告。注意它是按手机触屏设计的，装在电视上能用但遥控器操作别扭，电视端建议配鼠标或手机遥控。仓库型条目，安装时按设备架构自动挑 arm64-v8a / armeabi-v7a 包。",
+      "apk": "",
+      "repo": "maotoumao/MusicFree",
+      "page": "",
+      "versionName": "1.0.2",
+      "versionCode": 410002,
+      "size": 28933710,
+      "source": "GitHub Releases",
+      "pinyin": "musicfree yinyue yy",
+      "tags": [
+        "音乐",
+        "播放器",
+        "开源"
+      ]
+    },
+    {
+      "id": "aerial-tv",
+      "name": "Aerial 桌面",
+      "pkg": "app.orchard.tv",
+      "category": "桌面",
+      "summary": "给国产电视做的干净桌面：仿 Apple TV 布局，没有广告和推荐流，只有你自己的 App、壁纸和航拍屏保，开机自动进桌面，待机不被清理。支持 Android TV 5.0+ 与全架构。这里固定取 standard 版；若 TCL / 海信固件拒绝安装声明 HOME 的应用，到 release 里换 aerial-guard.apk 手动装。",
+      "apk": "https://github.com/pengchujin/aerial-tv/releases/download/v2.38/aerial-standard.apk",
+      "repo": "",
+      "page": "",
+      "versionName": "2.38",
+      "versionCode": 202,
+      "size": 3279809,
+      "source": "GitHub Releases",
+      "pinyin": "aerial zhuomian zm",
+      "tags": [
+        "桌面",
+        "启动器",
+        "无广告"
+      ]
+    },
+    {
+      "id": "yuping",
+      "name": "羽乒赛务",
+      "pkg": "com.courtside.yuping",
+      "category": "体育",
+      "summary": "羽毛球 / 乒乓球赛事工具（badminton 项目），APK 内显示名「羽乒赛务」。手机端应用，没有 leanback 电视入口，装在电视上要配鼠标或手机遥控来点。直链固定取 V1.18；该 release 的 tag 是中文「羽毛球乒乓球赛事」，链接里必须写成百分号编码形式。",
+      "apk": "https://github.com/lzhmh/badminton/releases/download/%E7%BE%BD%E6%AF%9B%E7%90%83%E4%B9%92%E4%B9%93%E7%90%83%E8%B5%9B%E4%BA%8B/V1.18.apk",
+      "repo": "",
+      "page": "",
+      "versionName": "V1.18",
+      "versionCode": 121,
+      "size": 284426,
+      "source": "GitHub Releases",
+      "pinyin": "yuping yp",
+      "tags": [
+        "体育",
+        "赛事"
+      ]
+    },
+    {
+      "id": "tvbee",
+      "name": "TVBee 助手",
+      "pkg": "app.tvbee.send",
+      "category": "工具",
+      "summary": "纯原生极轻的电视端装配助手（约 1.7MB）：电视上出 4 位口令或 6 位码，手机上打开官网就能把 APK 推到电视装好，跨网络也能推，免登录、零广告，客户端源码公开。装不进去的电视用它比 U 盘方便。仓库型条目，安装时实时取 GitHub 最新 release（当前 v1.2.1，资产 TVBee-v1.2.1-tv.apk）。",
+      "apk": "",
+      "repo": "aitvbee/tvbee-sender",
+      "page": "https://send.tvbee.net/",
+      "versionName": "1.2.1",
+      "versionCode": 13,
+      "size": 1804210,
+      "source": "GitHub Releases",
+      "pinyin": "tvbee zhushou zs",
+      "tags": [
+        "工具",
+        "推送安装",
+        "远程安装"
+      ]
+    },
+    {
+      "id": "yunshi-tv",
+      "name": "云视听极光",
+      "pkg": "com.ktcp.video",
+      "category": "影视",
+      "summary": "腾讯视频的电视版（南方新媒体 + 腾讯），电影、剧集、综艺、动漫、体育正版点播，支持 4K、杜比、DLNA/AirPlay 投屏，微信/QQ 登录、观看记录云同步。直链是腾讯官方 CDN（tv.qq.com 给的就是这个包，实测 1 秒内下完），版本 4.7.0.1023、Android 4.0+、只有 armeabi 32 位库（64 位盒子靠兼容层照样能跑）。更新由应用内自己升，这里不跟版本。",
+      "apk": "https://dldir1.qq.com/qqmi/kt/snm/video/tv_video_4.7.0.1023_android_16118.apk",
+      "repo": "",
+      "page": "https://tv.qq.com/",
+      "versionName": "4.7.0.1023",
+      "versionCode": 6806,
+      "size": 19280429,
+      "source": "腾讯官方 CDN",
+      "pinyin": "yunshiting jiguang yst jg",
+      "tags": [
+        "影视",
+        "腾讯视频",
+        "正版点播"
+      ]
+    },
+    {
+      "id": "yunshi-lite",
+      "name": "云视听极光极速版",
+      "pkg": "com.ktcp.svideo",
+      "category": "影视",
+      "summary": "云视听极光的轻量版，同一个官方站点给的低配包：体积小一点、minSdk 14，专治老盒子、老电视和内存紧张的机器。包名和主版不同（com.ktcp.svideo），可以和主版共存。只有 armeabi 32 位库。",
+      "apk": "https://dldir1.qq.com/qqmi/kt/snm/video/tv_video_4.7.2.30000_android_16126.apk",
+      "repo": "",
+      "page": "https://tv.qq.com/",
+      "versionName": "4.7.2.30000",
+      "versionCode": 6840,
+      "size": 17484374,
+      "source": "腾讯官方 CDN",
+      "pinyin": "yunshiting jisuban yst jsb",
+      "tags": [
+        "影视",
+        "腾讯视频",
+        "低配盒子"
+      ]
+    },
+    {
+      "id": "tvbox",
+      "name": "TVBox",
+      "pkg": "com.github.tvbox.osc.jun",
+      "category": "影视",
+      "summary": "老牌影视聚合壳，本身不带内容，接口（源）要自己配。j4Uq 的构建分 java / python 多种口味，这里按盒子架构给 64 位和 32 位两个包（java64 / java32，java 播放器版，最通用）。注意：内容合规由你使用的接口决定；作者每次发版的 versionCode 恒为 1，所以商店用版本号判断不出更新，装新版请先卸载再装或到 release 页面手动下载。",
+      "apk": "",
+      "abi": {
+        "arm64-v8a": "https://github.com/j4Uq/TVBoxOSC/releases/download/20261111-1518/TVBox_q215613905_20261111-1518-java64.apk",
+        "armeabi-v7a": "https://github.com/j4Uq/TVBoxOSC/releases/download/20261111-1518/TVBox_q215613905_20261111-1518-java32.apk"
+      },
+      "repo": "j4Uq/TVBoxOSC",
+      "page": "https://github.com/j4Uq/TVBoxOSC/releases",
+      "versionName": "20261111-1518",
+      "versionCode": 1,
+      "size": 20776169,
+      "source": "GitHub Releases",
+      "pinyin": "tvbox",
+      "tags": [
+        "影视",
+        "壳",
+        "自备源"
+      ]
+    }
+  ]
+}

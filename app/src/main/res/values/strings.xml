@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">嗨视货架</string>
+    <string name="app_sub">开源与国内应用 · 遥控器直接装</string>
+    <string name="categories">分类</string>
+    <string name="search">搜索</string>
+    <string name="search_hint">搜索应用名 / 拼音首字母 / 包名</string>
+    <string name="installed">已安装</string>
+    <string name="local_apk">本地导入</string>
+    <string name="settings">设置</string>
+    <string name="install">安装</string>
+    <string name="update">更新</string>
+    <string name="open">打开</string>
+    <string name="uninstall">卸载</string>
+    <string name="cancel">取消</string>
+    <string name="ok">确定</string>
+    <string name="loading">加载中…</string>
+    <string name="no_result">没有找到应用</string>
+    <string name="no_apk">没有找到 APK 文件</string>
+    <string name="downloading">下载中</string>
+    <string name="install_permission">需要先允许「安装未知应用」，已在设置页打开开关，回来再点安装即可</string>
+    <string name="push_title">手机推送 APK</string>
+    <string name="push_tip">手机连同一个 Wi-Fi，浏览器打开下面地址，选 APK 上传即可安装</string>
+    <string name="choose_file">选择文件</string>
+    <string name="scan_again">重新扫描</string>
+    <string name="refresh_catalog">刷新目录</string>
+    <string name="about">关于</string>
+    <string name="disclaimer">内置官方应用其它链接谨慎使用！</string>
+    <string name="exit_back_once">再按一次返回键退出</string>
+    <string name="exit_app">⏏  退出</string>
+    <string name="disclaimer_marquee">免责声明：本软件开源均所有取自网上不作商用！</string>
+</resources>

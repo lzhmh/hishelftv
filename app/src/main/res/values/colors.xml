@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0B0F14</color>
+    <color name="bg_top">#111823</color>
+    <color name="surface">#161D27</color>
+    <color name="surface_focus">#22303F</color>
+    <color name="stroke">#2A3646</color>
+    <color name="text_primary">#F2F6FB</color>
+    <color name="text_secondary">#93A2B5</color>
+    <color name="accent">#3FB1FF</color>
+    <color name="accent_dim">#1B4C6B</color>
+    <color name="ok">#41D18B</color>
+    <color name="warn">#FFC24B</color>
+    <color name="danger">#FF6B6B</color>
+
+    <!-- 卡片分色：内置=浅绿、默认导入=浅紫、其它导入=OpenShelf 深卡面，三色差别拉大 -->
+    <color name="card_builtin">#C8E6C9</color>
+    <color name="card_builtin_focus">#A5D6A7</color>
+    <color name="card_builtin_stroke">#2E7D32</color>
+
+    <color name="card_default">#E1BEE7</color>
+    <color name="card_default_focus">#CE93D8</color>
+    <color name="card_default_stroke">#6A1B9A</color>
+
+    <!-- 其它导入：直接照搬 OpenShelf 的深色卡面（Mat #222220 / Hair #2E2E2B），字反白 -->
+    <color name="card_other">#222220</color>
+    <color name="card_other_focus">#34342F</color>
+    <color name="card_other_stroke">#2E2E2B</color>
+    <color name="card_other_text">#F2F2EE</color>
+    <color name="card_other_text_dim">#CFCFC9</color>
+
+    <!-- 图例色块的加深外框 -->
+    <color name="swatch_builtin_stroke">#2E7D32</color>
+    <color name="swatch_default_stroke">#6A1B9A</color>
+    <color name="swatch_other_stroke">#3D3D39</color>
+
+    <!-- 浅底卡片上的深色文字 -->
+    <color name="card_text">#12212E</color>
+    <color name="card_text_dim">#4E6274</color>
+</resources>
