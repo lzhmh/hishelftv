@@ -18,6 +18,22 @@
       "tags": ["应用市场", "商店", "必备"]
     },
     {
+      "id": "GenTV TV",
+      "name": "GenTV 桌面",
+      "pkg": "com.gentv.tv",
+      "category": "桌面",
+      "summary": "给电视换一块没广告的桌面，用手机就能安装、清理预装应用和遥控。",
+      "apk": "https://github.com/Elaine-Lynn/GenTV/releases/download/v3.7.39/gentv-tv-v3.7.39-code61.apk",
+      "repo": "",
+      "page": "",
+      "versionName": "3.7.39",
+      "versionCode": ,
+      "size": ,
+      "source": "GitHub Releases",
+      "pinyin": "",
+      "tags": ["桌面", "启动器", "无广告"]
+    },
+    {
       "id": "shafa-market",
       "name": "沙发管家",
       "pkg": "com.shafa.market",
